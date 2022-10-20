@@ -1,6 +1,9 @@
 Welcome to the UTHSC-ENT-public wiki!
 # UTHSC-ENT
-## Attendings
+
+<details>
+<summary> Attendings </summary>
+
 ### - [Sansoni](...)
 ### - [Gleysteen](...)
 ### - [Wood](...)
@@ -13,6 +16,7 @@ Welcome to the UTHSC-ENT-public wiki!
 ### - [Beckford](...)
 ### - [Sheyn](...)
 ### - [McClain](...)
+</details> 
 
 ## Topics
 
