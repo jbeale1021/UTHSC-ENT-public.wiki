@@ -2,7 +2,7 @@ Welcome to the UTHSC-ENT-public wiki!
 # UTHSC-ENT
 ## Attendings 
 
-### - [Sansoni](...)
+### - [Sansoni](https://github.com/jbeale1021/UTHSC-ENT-public/wiki/Sansoni)
 ### - [Gleysteen](...)
 ### - [Wood](...)
 ### - [Dedhia](...)
