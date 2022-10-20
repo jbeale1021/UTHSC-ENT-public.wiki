@@ -1,8 +1,6 @@
 Welcome to the UTHSC-ENT-public wiki!
 # UTHSC-ENT
 ## Attendings 
-<details>
-<summary> </summary>
 
 ### - [Sansoni](...)
 ### - [Gleysteen](...)
@@ -16,7 +14,6 @@ Welcome to the UTHSC-ENT-public wiki!
 ### - [Beckford](...)
 ### - [Sheyn](...)
 ### - [McClain](...)
-</details> 
 
 ## Topics
 
@@ -34,3 +31,8 @@ Welcome to the UTHSC-ENT-public wiki!
 ### - Pediatrics
 ### - Rhinology
 ### - VA
+
+
+<details>
+<summary> drop down </summary>
+</details> 
