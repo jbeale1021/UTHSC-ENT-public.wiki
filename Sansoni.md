@@ -1,4 +1,4 @@
-1. DL (Sansoni) (https://github.com/jbeale1021/UTHSC-ENT-public/wiki/DL-(Sansoni))
+1. [DL](https://github.com/jbeale1021/UTHSC-ENT-public/wiki/DL-(Sansoni)
 2. Neck Dissection (Sansoni)
 3. Thyroidectomy (Sansoni)
 4. Parathyroidectomy (Sansoni)
