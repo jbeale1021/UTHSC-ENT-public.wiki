@@ -1,8 +1,8 @@
 Welcome to the UTHSC-ENT-public wiki!
 # UTHSC-ENT
-
+## Attendings 
 <details>
-<summary> Attendings </summary>
+<summary> </summary>
 
 ### - [Sansoni](...)
 ### - [Gleysteen](...)
