@@ -1,4 +1,7 @@
-**Pre-op: **
-jdjflasdj
+## Pre-op: 
 
-**Post op: **
+## Procedure:
+
+## Post op:
+
+## Pearls & Pimps:
