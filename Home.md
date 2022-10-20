@@ -35,4 +35,5 @@ Welcome to the UTHSC-ENT-public wiki!
 
 <details>
 <summary> drop down </summary>
+Content goes here
 </details> 
